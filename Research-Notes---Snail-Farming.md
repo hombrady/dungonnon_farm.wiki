@@ -55,5 +55,4 @@ Next steps. Deeper research, including farm visits to some Irish snail farms is 
 
 [A website about how to build your own snail farm](http://snailfarmbusinessplan.com/noticia/create-your-own-snail-farm.html). The website is by a group of Spanish students who did a heliciculture research project on how create a commercial snail farm.  The results of their project are not actually available on the website, but can be bought for EUR8. Declan emailed them on 28/01/17 with an enquiry on how to buy the information. 
 
-Is snail slime really good for your skin? 
-https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/
+[Is snail slime really good for your skin?](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/)
