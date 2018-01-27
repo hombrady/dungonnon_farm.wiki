@@ -10,18 +10,23 @@ Enclosures for the snail breeding would need to be built, but otherwise, yes.
 Don't yet know, but there are mentions of FSAI and Dept of Agriculture so clearly there are standards that would need to be abided by. Action to contact these bodies. 
 
 **What are the setup costs?**
-
+_TBC_
 **What grants are available?**
-
+_TBC_
 
 **What qualifications are required?**
 None, it would seem. Just some training and know how on how to 
 
 **What is the maturity level of the industry?**
-there appear to be about 20 small scale snail farms in Ireland with 30 more opening. 
+In Ireland, there appears to be approximately 20 small scale snail farms in Ireland with 30 more opening. 
 
 **How sustainable is this industry?**
 In terms of farming meat, snail farming appears to be low impact, comparatively speaking. Low CO2 output is the key to the low impact. 
+
+**are there any human health benefits if the product from this type of farming is consumed?**
+Snail meat is very low in calories, making it an attractive option for a meat eater who is counting calories. From [this article](http://healthyeating.sfgate.com/nutrition-eating-snails-3556.html), "A 100-gram serving of snails -- about 3.5 ounces -- provides 90 calories. Most of the calories in a dish of snails come from protein. A serving of snails packs a protein punch, that, while not quite equal to beef or chicken, compares favorably with seafood." 
+
+Skin health is an interesting angle. From [this article](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/), paragraph 3: "The slime excreted by snails (known as snail mucin) helps them to heal cuts and protect against bacteria and UV rays. It’s rich in proteins, hyaluronic acid, anti-microbials, and copper peptides, which (for human use) help to stimulate the production of collagen and elastin, protect from free radicals, soothe inflammation, repair damaged tissues, and improve hydration – leading to clearer, brighter, smoother skin."
 
 **What is the indicative profit per acre?**
 According to some of the articles there can be profit of up to 17-20k per acre. This would be from year 2 once the initial setup costs, including the cost of snails, have been covered. This needs closer examination and verification. 
@@ -52,4 +57,5 @@ How to build your own snail farm
 
 http://snailfarmbusinessplan.com/noticia/create-your-own-snail-farm.html
 
-
+Is snail slime really good for your skin? 
+https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/
