@@ -38,25 +38,22 @@ To get started it is estimated that x amount of weeks work would be required...a
 **are there any innovative uses of the product? Uses that haven’t been fully exploited yet?**
 Fertiliser from shells, culinary and protein source from the meat, and skincare products from the serum appear to be the traditional uses of snail parts. Worth looking into the use of serum a bit deeper. Dec to investigate with his employer, a skincare business! 
 
+**conclusion and next steps**
+Conclusion. Snail farming looks like a feasible option. Clear markets exist for all parts of the snail. Cost of entry is relatively low. Time committment would likely be high, but that needs further investigation.
+
+Next steps. Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). 
+
 ### # Materials Read, References, Sources.
 
-These folks in Carlow are rearing snails 'free range' and claim that this gives them a superior flavour. Also notable for their mention of FSAI, Dept Agriculture and regularly testing for salmonella and ecoli.  They also offer "guidance and support" for others who may wish to start snail farming
+[These folks](http://www.irishsnailfarm.ie/) in Carlow are rearing snails 'free range' and claim that this gives them a superior flavour. Also notable for their mention of FSAI, Dept Agriculture and regularly testing for salmonella and ecoli.  They also offer "guidance and support" for others who may wish to start snail farming
 
-http://www.irishsnailfarm.ie/
+[Useful Irish Times article](https://www.irishtimes.com/life-and-style/food-and-drink/snail-farming-there-s-money-in-that-1.2867587)with information on other snail farmers in Ireland, including one who is processing the snails in Kildare. 
 
-Useful article with some info on other snail farmers in Ireland, including one who is processing the snails in Kildare. 
+[Good article from the Independent](https://www.independent.ie/business/farming/agri-business/an-acre-may-raise-a-cow-but-it-will-also-grow-snails-worth-40000-35803661.html) with some insights into the commercials of snail farming (cost of entry, sales, profit)
 
-https://www.irishtimes.com/life-and-style/food-and-drink/snail-farming-there-s-money-in-that-1.2867587
+[Another Irish Times Article](https://www.irishtimes.com/life-and-style/food-and-drink/irish-snail-farmers-on-the-money-trail-1.3294714)
 
-Good article with some indicators into the commercials of snail farming (cost of entry, sales, profit)
-
-https://www.independent.ie/business/farming/agri-business/an-acre-may-raise-a-cow-but-it-will-also-grow-snails-worth-40000-35803661.html
-
-https://www.irishtimes.com/life-and-style/food-and-drink/irish-snail-farmers-on-the-money-trail-1.3294714
-
-How to build your own snail farm
-
-http://snailfarmbusinessplan.com/noticia/create-your-own-snail-farm.html
+[A website about how to build your own snail farm](http://snailfarmbusinessplan.com/noticia/create-your-own-snail-farm.html). The website is by a group of Spanish students who did a heliciculture research project on how create a commercial snail farm.  The results of their project are not actually available on the website, but can be bought for EUR8. Declan emailed them on 28/01/17 with an enquiry on how to buy the information. 
 
 Is snail slime really good for your skin? 
 https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/
