@@ -1,6 +1,6 @@
 ### # Standard Research Angles. 
 
-## # The Market
+## ### ## # The Market
 
 **Is there a market? Where is it?**
 Yes, there appears to be a large market in Europe, most notably France, Spain and Italy and also in the Middle East. Demand outweighs supply in Europe and the middle eastern market is in its infancy, expected to grow and is therefore largely untapped. 
