@@ -1,21 +1,30 @@
 ### # Standard Research Angles. 
 
+## # The Market
+
 **Is there a market? Where is it?**
 Yes, there appears to be a large market in Europe, most notably France, Spain and Italy and also in the Middle East. Demand outweighs supply in Europe and the middle eastern market is in its infancy, expected to grow and is therefore largely untapped. 
 
+## # The Farm
 **Is the farm suitable?**
 Enclosures for the snail breeding would need to be built, but otherwise, yes.  
 
 **What legal/compliance applies?**
 Don't yet know, but there are mentions of FSAI and Dept of Agriculture so clearly there are standards that would need to be abided by. Action to contact these bodies. 
 
-**What are the setup costs?**
+**Would construction be required to facilitate this type of farming?**
+
+**If building or construction of any significance is required to get started, are there any things the could be repurposed, reused, to help with that?**
+
+**From where do the setup costs come for this type of farming? e.g. machinery, construction, certifications, stock, licences, and so on**
 _TBC_
 
-**What grants are available?**
+**Expertise. Would any expertise be required, what type, would it have to be paid for while we develop own skills?**
+
+**Are there any grants, govt or business-funded, available?**
 _TBC_
 
-**What qualifications are required?**
+**What qualifications are required for this type of farming?**
 None, it would seem. Just some training and know how on how to 
 
 **What is the maturity level of the industry?**
@@ -41,9 +50,11 @@ Fertiliser from shells, culinary and protein source from the meat, and skincare 
 **conclusion and next steps**
 Conclusion. Snail farming looks like a feasible option. Clear markets exist for all parts of the snail. Cost of entry is relatively low. Time committment would likely be high, but that needs further investigation.
 
-Next steps. Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). 
+Next steps. Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). This research phase should include a much more in-dept examination of numbers. 
 
 ### # Materials Read, References, Sources.
+
+[Heliculture](https://en.wikipedia.org/wiki/Heliciculture#Favorable_conditions), the process of raising land snails for the purpose of human use. 
 
 [These folks](http://www.irishsnailfarm.ie/) in Carlow are rearing snails 'free range' and claim that this gives them a superior flavour. Also notable for their mention of FSAI, Dept Agriculture and regularly testing for salmonella and ecoli.  They also offer "guidance and support" for others who may wish to start snail farming
 
