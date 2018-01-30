@@ -1,11 +1,11 @@
-### # Standard Research Angles. 
+# Standard Research Angles. 
 
-## ### ## # The Market
+## The Market
 
 **Is there a market? Where is it?**
 Yes, there appears to be a large market in Europe, most notably France, Spain and Italy and also in the Middle East. Demand outweighs supply in Europe and the middle eastern market is in its infancy, expected to grow and is therefore largely untapped. 
 
-## # The Farm
+## The Farm
 **Is the farm suitable?**
 Enclosures for the snail breeding would need to be built, but otherwise, yes.  
 
@@ -52,7 +52,7 @@ Conclusion. Snail farming looks like a feasible option. Clear markets exist for 
 
 Next steps. Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). This research phase should include a much more in-dept examination of numbers. 
 
-### # Materials Read, References, Sources.
+## Materials Read, References, Sources.
 
 [Heliculture](https://en.wikipedia.org/wiki/Heliciculture#Favorable_conditions), the process of raising land snails for the purpose of human use. 
 
