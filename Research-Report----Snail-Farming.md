@@ -1,7 +1,5 @@
-# Standard Research Angles. 
-
 ## The Product(s).
-**What could be produced from this type of farming?**
+**What could be produced from snail farming?**
 Snail meat can be sold as Escargot for use in cuisine and as an alternative protein source. 
 
 Snail shells are 98% calcium carbonate and can be used as hens feed. Good for organic hens especially.They can also be used as a component of an organic soil fertiliser.
