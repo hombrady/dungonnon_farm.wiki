@@ -6,7 +6,7 @@ Snail shells are 98% calcium carbonate and can be used as hens feed. Good for or
 
 Snail slime, or serum, is used in cosmetic skincare products in Korea.
 
-**are there any human health benefits from the consumption snail products?**
+**Are there any human health benefits from the consumption snail products?**
 Snail meat is very low in calories, making it an attractive option for a meat eater who is counting calories. From [this article](http://healthyeating.sfgate.com/nutrition-eating-snails-3556.html), "A 100-gram serving of snails -- about 3.5 ounces -- provides 90 calories. Most of the calories in a dish of snails come from protein. A serving of snails packs a protein punch, that, while not quite equal to beef or chicken, compares favorably with seafood." 
 
 Skin health is an interesting angle. From [this article](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/), paragraph 3: "The slime excreted by snails (known as snail mucin) helps them to heal cuts and protect against bacteria and UV rays. It’s rich in proteins, hyaluronic acid, anti-microbials, and copper peptides, which (for human use) help to stimulate the production of collagen and elastin, protect from free radicals, soothe inflammation, repair damaged tissues, and improve hydration – leading to clearer, brighter, smoother skin."
