@@ -37,7 +37,9 @@ _TBC_
 
 **If building or construction of any significance is required to get started, are there any things the could be repurposed, reused, to help with that?** If the snails were to be processed on site then the use of some of the sheds on the farm would surely be possible. It seems that only one man in Ireland is processing though so there must be a reason for that, costs or expertise or both, perhaps. Merits looking into this a bit further. 
 
-**Expertise. Would any expertise be required, what type, would it have to be paid for while we develop own skills?**Heliculture, we would need to learning about:
+**Expertise. Would any expertise be required? What?**
+Heliculture, we would need to learn about:
+
 * the biology of snails, their lifecycle, breeding patterns, and so on.
 * the everyday upkeep of the snails.
 * how to build the enclosures.
