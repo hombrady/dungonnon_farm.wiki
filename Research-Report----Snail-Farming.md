@@ -6,6 +6,11 @@ Snail shells are 98% calcium carbonate and can be used as hens feed. Good for or
 
 Snail slime, or serum, is used in cosmetic skincare products in Korea.
 
+**are there any human health benefits from the consumption snail products?**
+Snail meat is very low in calories, making it an attractive option for a meat eater who is counting calories. From [this article](http://healthyeating.sfgate.com/nutrition-eating-snails-3556.html), "A 100-gram serving of snails -- about 3.5 ounces -- provides 90 calories. Most of the calories in a dish of snails come from protein. A serving of snails packs a protein punch, that, while not quite equal to beef or chicken, compares favorably with seafood." 
+
+Skin health is an interesting angle. From [this article](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/), paragraph 3: "The slime excreted by snails (known as snail mucin) helps them to heal cuts and protect against bacteria and UV rays. It’s rich in proteins, hyaluronic acid, anti-microbials, and copper peptides, which (for human use) help to stimulate the production of collagen and elastin, protect from free radicals, soothe inflammation, repair damaged tissues, and improve hydration – leading to clearer, brighter, smoother skin."
+
 ## The Market
 **What are the markets for the products?**
 For Escargot, there is a worldwide market that is undersupplied in Europe (France, Spain, Italy). Demand outweighs supply in Europe and the middle eastern market is in its infancy. Direct supply to Irish restaurants would surely be possible too, but this is likely to be a small market.
@@ -18,11 +23,8 @@ For snail shells, if enough were being produced then there could be a market in 
 This needs to be looked into a bit further by talking to farmers.
 
 ## The Farm
-**Is the farm suitable?**
-Enclosures for the snail breeding would need to be built, but otherwise, yes.  
-
-**What legal/compliance applies?**
-Don't yet know, but there are mentions of FSAI and Dept of Agriculture so clearly there are standards that would need to be abided by. Action to contact these bodies. 
+**Is the farm at Dungonnon suitable?**
+Enclosures for the snail breeding would need to be built and flat land appears to be required. So, yes, the 
 
 ## Getting Started with snail farming.
 **From where do the setup costs come for snail farming?** 
@@ -56,10 +58,8 @@ Snail farming appears to be very low impact, comparatively speaking. Low CO2 out
 **are there any threats to the industry of snail farming?**
 In the near term, and as is the case with the farming of any livestock for meat, snail farming will face a threat from the trend towards the consumption of plant based proteins, e.g. pea protein. In the longer term, meat farming will also face a threat from the production of [cultured meat](https://en.wikipedia.org/wiki/Cultured_meat) which will become popular in the next decade or so. Both of these threats are controlled by the expectation that the majority of cultures and countries will still prefer their protein source to be from farmed animals.  
 
-**are there any human health benefits from the consumption snail products?**
-Snail meat is very low in calories, making it an attractive option for a meat eater who is counting calories. From [this article](http://healthyeating.sfgate.com/nutrition-eating-snails-3556.html), "A 100-gram serving of snails -- about 3.5 ounces -- provides 90 calories. Most of the calories in a dish of snails come from protein. A serving of snails packs a protein punch, that, while not quite equal to beef or chicken, compares favorably with seafood." 
-
-Skin health is an interesting angle. From [this article](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/), paragraph 3: "The slime excreted by snails (known as snail mucin) helps them to heal cuts and protect against bacteria and UV rays. It’s rich in proteins, hyaluronic acid, anti-microbials, and copper peptides, which (for human use) help to stimulate the production of collagen and elastin, protect from free radicals, soothe inflammation, repair damaged tissues, and improve hydration – leading to clearer, brighter, smoother skin."
+**What legal/compliance applies?**
+Don't yet know, but there are mentions of FSAI and Dept of Agriculture so clearly there are standards that would need to be abided by. Action to contact these bodies. 
 
 **What is the indicative profit per acre?**
 According to some of the articles there can be profit of up to 17-20k per acre. This would be from year 2 once the initial setup costs, including the cost of snails, have been covered. This needs closer examination and verification.  
