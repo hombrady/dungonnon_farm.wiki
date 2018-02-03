@@ -2,9 +2,7 @@
 
 ## The Product(s).
 **What could be produced from this type of farming?**
-Snail meat can be used sold:
-*  as Escargot for use in cuisine. 
-*  as an alternative protein source
+Snail meat can be sold as Escargot for use in cuisine and as an alternative protein source. 
 
 Snail shells are 98% calcium carbonate and can be used as hens feed. Good for organic hens especially.They can also be used as a component of an organic soil fertiliser.
 
@@ -19,7 +17,7 @@ For serum, the Korean cosmetics market.
 For snail shells, if enough were being produced then there could be a market in selling the shells for use in making organic fertiliser. 
 
 **is the market seasonal?**
-
+This needs to be looked into a bit further by talking to farmers.
 
 ## The Farm
 **Is the farm suitable?**
@@ -28,6 +26,7 @@ Enclosures for the snail breeding would need to be built, but otherwise, yes.
 **What legal/compliance applies?**
 Don't yet know, but there are mentions of FSAI and Dept of Agriculture so clearly there are standards that would need to be abided by. Action to contact these bodies. 
 
+## Getting Started with snail farming.
 **From where do the setup costs come for snail farming?** 
 Building the enclosures. 
 Buying the breeding snails.
@@ -49,6 +48,7 @@ Courses are available from the Gaelic Escargot people in Carlow, EUR 250 for a d
 **Are there any grants, govt or business-funded, available?**
 Needs to be looked into.
  
+## The snail farming industry.
 **What is the maturity level of the industry?**
 In Ireland, there appears to be approximately 20 small scale snail farms in Ireland with 30 more opening. 
 
