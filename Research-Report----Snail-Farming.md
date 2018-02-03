@@ -68,12 +68,12 @@ Fertiliser from shells, culinary and protein source from the meat, and skincare 
 
 ## Labour intensity
 **what is the predicted work requirement for the farming of snails?**
-This needs further investigation. As with any type of farming there will be the effort required to get going which, with snails, appears to be minor in relative terms. Need further investigation and best option is to ask farmers directly on farm visits.
+This needs further investigation. As with any type of farming there will be the effort required to get going and then the effort required to keep it going and/or scale it out. The effort to get going with snails appears to be minor in relative terms. This all needs further investigation by talking to farmers directly on farm visits.
 
 ## Conclusion and next steps
-**Conclusion.** Snail farming looks like a feasible option. Clear markets exist for all parts of the snail. Cost of entry is relatively low. Time committment would likely be high, but that needs further investigation.
+**Conclusion.** Snail farming appears to be a feasible option for the use of some of the land. Clear markets exist for all parts of the snail. Cost of entry appears to be relatively low. Time committment would likely be high, but that needs further investigation.
 
-**Next steps.** Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). A much more in-dept examination of numbers should be done too.
+**Next steps.** Deeper research, including farm visits to some Irish snail farms is merited. A much more in-dept examination of numbers should be done too.
 
 ## Materials Read, References, Sources.
 
