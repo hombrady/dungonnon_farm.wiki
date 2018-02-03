@@ -1,4 +1,4 @@
-## The Product(s).
+## The Products.
 **What could be produced from snail farming?**
 Snail meat can be sold as Escargot for use in cuisine and as an alternative protein source. 
 
