@@ -41,7 +41,6 @@ _TBC_
 * the biology of snails, their lifecycle, breeding patterns, and so on.
 * the everyday upkeep of the snails.
 * how to build the enclosures.
-* ...
 
 Courses are available from the Gaelic Escargot people in Carlow, EUR 250 for a day.  
 
@@ -88,6 +87,6 @@ This needs further investigation. As with any type of farming there will be the 
 
 [Another Irish Times Article](https://www.irishtimes.com/life-and-style/food-and-drink/irish-snail-farmers-on-the-money-trail-1.3294714)
 
-[A website about how to build your own snail farm](http://snailfarmbusinessplan.com/noticia/create-your-own-snail-farm.html). The website is by a group of Spanish students who did a heliciculture research project on how create a commercial snail farm.  The results of their project are not actually available on the website, but can be bought for EUR8. Declan emailed them on 28/01/17 with an enquiry on how to buy the information. 
+[A website about how to build your own snail farm](http://snailfarmbusinessplan.com/noticia/create-your-own-snail-farm.html). The website is by a group of Spanish students who did a heliciculture research project on how create a commercial snail farm.  The results of their project are available on [Dec's Google Drive](https://drive.google.com/file/d/0ByhTUQ9azOALMkpLX1huVGFWR0JrWVlqb00xeEZhWjZhTWhj/view?usp=drive_web)
 
 [Is snail slime really good for your skin?](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/)
