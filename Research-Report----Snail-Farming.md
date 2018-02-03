@@ -1,9 +1,25 @@
 # Standard Research Angles. 
 
-## The Market
+## The Product(s).
+**What could be produced from this type of farming?**
+Snail meat can be used sold:
+*  as Escargot for use in cuisine. 
+*  as an alternative protein source
 
-**Is there a market? Where is it?**
-Yes, there appears to be a large market in Europe, most notably France, Spain and Italy and also in the Middle East. Demand outweighs supply in Europe and the middle eastern market is in its infancy, expected to grow and is therefore largely untapped. 
+Snail shells are 98% calcium carbonate and can be used as hens feed. Good for organic hens especially.They can also be used as a component of an organic soil fertiliser.
+
+Snail slime, or serum, is used in cosmetic skincare products in Korea.
+
+## The Market
+**What are the markets for the products?**
+For Escargot, there is a worldwide market that is undersupplied in Europe (France, Spain, Italy). Demand outweighs supply in Europe and the middle eastern market is in its infancy. Direct supply to Irish restaurants would surely be possible too, but this is likely to be a small market.
+
+For serum, the Korean cosmetics market.  
+
+For snail shells, if enough were being produced then there could be a market in selling the shells for use in making organic fertiliser. 
+
+**is the market seasonal?**
+
 
 ## The Farm
 **Is the farm suitable?**
@@ -12,45 +28,55 @@ Enclosures for the snail breeding would need to be built, but otherwise, yes.
 **What legal/compliance applies?**
 Don't yet know, but there are mentions of FSAI and Dept of Agriculture so clearly there are standards that would need to be abided by. Action to contact these bodies. 
 
-**Would construction be required to facilitate this type of farming?**
-
-**If building or construction of any significance is required to get started, are there any things the could be repurposed, reused, to help with that?**
-
-**From where do the setup costs come for this type of farming? e.g. machinery, construction, certifications, stock, licences, and so on**
+**From where do the setup costs come for snail farming?** 
+Building the enclosures. 
+Buying the breeding snails.
+Distribution. 
+A cost-incurring mistake or two ought to be expected, so some contingency money should be budgeted for this.
+e.g. machinery, construction, certifications, stock, licences, and so on**
 _TBC_
 
-**Expertise. Would any expertise be required, what type, would it have to be paid for while we develop own skills?**
+**If building or construction of any significance is required to get started, are there any things the could be repurposed, reused, to help with that?** If the snails were to be processed on site then the use of some of the sheds on the farm would surely be possible. It seems that only one man in Ireland is processing though so there must be a reason for that, costs or expertise or both, perhaps. Merits looking into this a bit further. 
+
+**Expertise. Would any expertise be required, what type, would it have to be paid for while we develop own skills?**Heliculture, we would need to learning about:
+* the biology of snails, their lifecycle, breeding patterns, and so on.
+* the everyday upkeep of the snails.
+* how to build the enclosures.
+* ...
+
+Courses are available from the Gaelic Escargot people in Carlow, EUR 250 for a day.  
 
 **Are there any grants, govt or business-funded, available?**
-_TBC_
-
-**What qualifications are required for this type of farming?**
-None, it would seem. Just some training and know how on how to 
-
+Needs to be looked into.
+ 
 **What is the maturity level of the industry?**
 In Ireland, there appears to be approximately 20 small scale snail farms in Ireland with 30 more opening. 
 
-**How sustainable is this industry?**
-In terms of farming meat, snail farming appears to be low impact, comparatively speaking. Low CO2 output is the key to the low impact. 
+**How does snail farming rate in terms of sustainability?** 
+Snail farming appears to be very low impact, comparatively speaking. Low CO2 output is the key to the low impact. 
 
-**are there any human health benefits if the product from this type of farming is consumed?**
+**are there any threats to the industry of snail farming?**
+In the near term, and as is the case with the farming of any livestock for meat, snail farming will face a threat from the trend towards the consumption of plant based proteins, e.g. pea protein. In the longer term, meat farming will also face a threat from the production of [cultured meat](https://en.wikipedia.org/wiki/Cultured_meat) which will become popular in the next decade or so. Both of these threats are controlled by the expectation that the majority of cultures and countries will still prefer their protein source to be from farmed animals.  
+
+**are there any human health benefits from the consumption snail products?**
 Snail meat is very low in calories, making it an attractive option for a meat eater who is counting calories. From [this article](http://healthyeating.sfgate.com/nutrition-eating-snails-3556.html), "A 100-gram serving of snails -- about 3.5 ounces -- provides 90 calories. Most of the calories in a dish of snails come from protein. A serving of snails packs a protein punch, that, while not quite equal to beef or chicken, compares favorably with seafood." 
 
 Skin health is an interesting angle. From [this article](https://www.beautybay.com/edited/is-snail-slime-really-good-for-skin/), paragraph 3: "The slime excreted by snails (known as snail mucin) helps them to heal cuts and protect against bacteria and UV rays. It’s rich in proteins, hyaluronic acid, anti-microbials, and copper peptides, which (for human use) help to stimulate the production of collagen and elastin, protect from free radicals, soothe inflammation, repair damaged tissues, and improve hydration – leading to clearer, brighter, smoother skin."
 
 **What is the indicative profit per acre?**
-According to some of the articles there can be profit of up to 17-20k per acre. This would be from year 2 once the initial setup costs, including the cost of snails, have been covered. This needs closer examination and verification. 
-
-**what is the indicative time investment?**
-To get started it is estimated that x amount of weeks work would be required...and when up and running y amount of hours per acre per week would be required. 
+According to some of the articles there can be profit of up to 17-20k per acre. This would be from year 2 once the initial setup costs, including the cost of snails, have been covered. This needs closer examination and verification.  
 
 **are there any innovative uses of the product? Uses that haven’t been fully exploited yet?**
 Fertiliser from shells, culinary and protein source from the meat, and skincare products from the serum appear to be the traditional uses of snail parts. Worth looking into the use of serum a bit deeper. Dec to investigate with his employer, a skincare business! 
 
-**conclusion and next steps**
-Conclusion. Snail farming looks like a feasible option. Clear markets exist for all parts of the snail. Cost of entry is relatively low. Time committment would likely be high, but that needs further investigation.
+## Labour intensity
+**what is the predicted work requirement for the farming of snails?**
+This needs further investigation. As with any type of farming there will be the effort required to get going which, with snails, appears to be minor in relative terms. Need further investigation and best option is to ask farmers directly on farm visits.
 
-Next steps. Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). This research phase should include a much more in-dept examination of numbers. 
+## Conclusion and next steps
+**Conclusion.** Snail farming looks like a feasible option. Clear markets exist for all parts of the snail. Cost of entry is relatively low. Time committment would likely be high, but that needs further investigation.
+
+**Next steps.** Deeper research, including farm visits to some Irish snail farms is merited. So too is the purchasing and review of the "how to build your own snail farm" Uni project results (see below). A much more in-dept examination of numbers should be done too.
 
 ## Materials Read, References, Sources.
 
