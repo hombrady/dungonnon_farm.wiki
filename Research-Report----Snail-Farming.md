@@ -2,7 +2,7 @@
 **What could be produced from snail farming?**
 Snail meat can be sold as Escargot for use in cuisine and as an alternative protein source. 
 
-Snail shells are 98% calcium carbonate and can be used as hens feed. Good for organic hens especially.They can also be used as a component of an organic soil fertiliser.
+Snail shells are 98% calcium carbonate and can be used as hens feed. Good for organic hens especially. They can also be used as a component of an organic soil fertiliser.
 
 Snail slime, or serum, is used in cosmetic skincare products in Korea.
 
@@ -24,7 +24,7 @@ This needs to be looked into a bit further by talking to farmers.
 
 ## The Farm
 **Is the farm at Dungonnon suitable?**
-Enclosures for the snail breeding would need to be built and flat land appears to be required. So, yes, the 
+Enclosures for the snails would need to be built and flat land appears to be required. So, yes, parts of the farm are suitable.
 
 ## Getting Started with snail farming.
 **From where do the setup costs come for snail farming?** 
