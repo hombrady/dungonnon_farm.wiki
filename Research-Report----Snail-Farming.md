@@ -32,8 +32,6 @@ Building the enclosures.
 Buying the breeding snails.
 Distribution. 
 A cost-incurring mistake or two ought to be expected, so some contingency money should be budgeted for this.
-e.g. machinery, construction, certifications, stock, licences, and so on**
-_TBC_
 
 **If building or construction of any significance is required to get started, are there any things the could be repurposed, reused, to help with that?** If the snails were to be processed on site then the use of some of the sheds on the farm would surely be possible. It seems that only one man in Ireland is processing though so there must be a reason for that, costs or expertise or both, perhaps. Merits looking into this a bit further. 
 
